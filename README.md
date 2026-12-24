@@ -1,33 +1,30 @@
-## Projelerim & Çalışmalarım
+## Projects & Research
 
-### 📅 2026 | Web Scraping
-* **[scraping-zyte-books](https://github.com/k19-sudo/scraping-zyte-books)**: Typescript + Playwright ile hedef internet sitesindeki verilerin kazımı işlemi.
+### 2026 | Web Scraping
+* **[scraping-zyte-books](https://github.com/k19-sudo/scraping-zyte-books)**: Web scarping on a targeted website with Typescript + Playwright.
 * **[recaptcha-v2-resolver-free](https://github.com/k19-sudo/recaptcha-v2-resolver-free)**: 100% Free and locally working reCaptcha-v2 resolver via whisper model.
 ---
 
-### 📅 2026 | C++ Projeler
-* **[bytesieve](https://github.com/k19-sudo/bytesieve)**: Cross-Platform C++ Magic byte yöntemi ile resim formatı tespiti. (WebP,PNG,JPEG)
+### 2026 | C++ Projects
+* **[bytesieve](https://github.com/k19-sudo/bytesieve)**: A cross-platform C++ library for automatic image format detection. (WebP,PNG,JPEG)
 
 ---
   
-### 📅 2026 | 🤖 Yapay Zeka ve Görüntü İşleme (AI & Computer Vision)
-* **[radar-detection-for-marine](https://github.com/randomizeduser2/radar-detection-for-marine)**: YOLOv26-nano segmentasyon ve EasyOCR kullanarak otonom radar durumu izleme aracı.
-* **[object-counter-w-yolo26](https://github.com/randomizeduser2/object-counter-w-yolo26)**: YOLOv26 modeli ile tanımlanmış nesnelerin sayısını gerçek zamanlı ölçen staj projesi.
-* **[tinyml-on-microchips](https://github.com/randomizeduser2/tinyml-on-microchips)**: Edge Impulse ve TensorFlow Lite kullanarak C++ ile mikroçiplerde gerçek zamanlı video akışı analizi.
-* **[k-nn-based-computer-vision-model](https://github.com/k19-sudo/knn-learning-model)**: K-Nearest Neighbour algoritmasını kullanılarak eğitilmiş olan computer vision modeli - Image Classification
-* **[fully-connected-feed-forward-neural-networks](https://github.com/k19-sudo/fully-connected-feed-forward-neural-networks)**: 2 farklı hidden layere sahip fully connected yapay sinir ağı.
+### 2026 | Machine Learning, Computer Vision & Deep Learning 
+* **[radar-detection-for-marine](https://github.com/randomizeduser2/radar-detection-for-marine)**: Autonomous solar status monitoring tool which uses YOLOv26-nano segmentation and EasyOCR.
+* **[object-counter-w-yolo26](https://github.com/randomizeduser2/object-counter-w-yolo26)**: A real-time object counting application which uses a YOLOv26 model to detect and count predefined objects in video streams.
+* **[tinyml-on-microchips](https://github.com/randomizeduser2/tinyml-on-microchips)**: Real-time video stream processing on microchips using Edge Impulse and TensorFlow Lite.
+* **[k-nn-based-computer-vision-model](https://github.com/k19-sudo/knn-learning-model)**: Computer vision model trained using the K-Nearest Neighbour(KNN) algorithm.
+* **[fully-connected-feed-forward-neural-networks](https://github.com/k19-sudo/fully-connected-feed-forward-neural-networks)**: A fully connected feed-forward neural network architecture consist of two different hidden layer.
 ---
 
-### 📅 2026 | 📟 Gömülü Sistemler ve IoT (Embedded Systems)
-* **[pico-2-comm-w-bt](https://github.com/randomizeduser2/pico-2-comm-w-bt)**: Raspberry Pi Pico'nun Bluetooth protokolü üzerinden bilgisayar ile haberleşmesini sağlayan Python tabanlı sistem.
-* **[esp8266-on-air](https://github.com/randomizeduser2/esp8266-on-air)**: ESP8266 modülü üzerinden uzak sunuculara ağ isteği gönderen ve çift yönlü iletişim sağlayan IoT projesi.
+### 2026 | Embedded Systems and loT
+* **[pico-2-comm-w-bt](https://github.com/randomizeduser2/pico-2-comm-w-bt)**: A Python-based system that enables communication between a Raspberry Pi Pico and a computer via Bluetooth.
+* **[esp8266-on-air](https://github.com/randomizeduser2/esp8266-on-air)**: An IoT project that sends network requests to remote servers and enables bidirectional communication using the ESP8266 module.
 
 ---
 
-### 🛠️ Aktif Kullanılan Teknolojiler
-Aşağıdaki diller ve standartlar üzerinde modern geliştirme süreçlerini takip ediyorum:
+### Tech Stack I use:
+* **For General Programming:** Rust, C ve C++17 / C++20 / C++23
+* **For Backend & Microservices:** TypeScript, Go, Rust
 
-* **Sistem Programlama:** C ve C++17 / C++20 / C++23 (Modern Standartlar)
-* **Backend & Mikroservis:** TypeScript, Go
-
----
